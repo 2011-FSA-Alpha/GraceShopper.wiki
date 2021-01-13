@@ -16,7 +16,7 @@ https://github.com/2011-FSA-Alpha/GraceShopper
 - CODENAME: wallpapr
 - Bigscreen
 
-## Architecture:
+## Architecture
 ### Views
 - NavBar
 - Home page (AllProducts)
