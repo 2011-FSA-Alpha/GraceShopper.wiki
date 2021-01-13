@@ -1,1 +1,73 @@
-Welcome to the GraceShopper wiki!
+GraceShopper: Alpha
+
+Team
+Ned Brennan —nedbrnnn@gmail.com
+Morgan Hu — morgan.hu738@gmail.com
+Azriel Goldman — azmaster3000@gmail.com
+Ricky Rhodes — rickyarhodes@gmail.com
+
+Norms
+https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de
+Github Project Management
+ https://github.com/2011-FSA-Alpha/GraceShopper/projects/1
+Repo
+https://github.com/2011-FSA-Alpha/GraceShopper
+Project Name Ideas:
+CODENAME: wallpapr
+Bigscreen
+Architecture:
+Views
+NavBar
+Home page (AllProducts)
+Body to show all the products
+Add item form (Admin privilege)
+User Home
+Single Product
+Shopping Cart
+Checkout
+Confirmation Page
+Login Page
+404 Page
+Admin Dashboard
+
+Forms
+
+Add Product
+Login
+Update Item
+Update Profile
+Add User 
+Search (stretch goal) 
+
+Filters
+
+Price
+Date Added
+Most Relevant
+Image Size
+File Type
+Free vs. Paid
+Dominant Color (stretch goal)
+
+Database Schema 
+Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
+
+Naming Conventions:
+	
+Components: PascalCase // eg. AllProducts
+Reducers: camelCase // eg. myStore
+Tests: type.spec.js // eg. AllProducts.test.js, myStore.test.js
+
+Commit Messages: 
+Semantic style — http://karma-runner.github.io/4.0/dev/git-commit-msg.html
+Eg. feat(AllProducts): display all products on the page
+
+Testing Style: 
+
+Framework: Mocha
+Assertions: Chai
+Front-end: Enzyme
+Back-end: Supertest
+
+Please write tests with the `expect` style in Chai
+https://www.chaijs.com/guide/styles/#expect
