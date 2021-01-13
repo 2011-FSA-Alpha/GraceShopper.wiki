@@ -17,8 +17,8 @@ CODENAME: wallpapr
 Bigscreen
 
 ## Architecture:
-Views
-NavBar
+###Views
+- NavBar
 Home page (AllProducts)
 Body to show all the products
 Add item form (Admin privilege)
