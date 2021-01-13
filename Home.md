@@ -1,21 +1,22 @@
-GraceShopper: Alpha
+# GraceShopper: Alpha
 
-Team
+## Team
 Ned Brennan —nedbrnnn@gmail.com
 Morgan Hu — morgan.hu738@gmail.com
 Azriel Goldman — azmaster3000@gmail.com
 Ricky Rhodes — rickyarhodes@gmail.com
 
-Norms
+## Norms
 https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de
-Github Project Management
+## Github Project Management
  https://github.com/2011-FSA-Alpha/GraceShopper/projects/1
-Repo
+## Repo
 https://github.com/2011-FSA-Alpha/GraceShopper
-Project Name Ideas:
+## Project Name Ideas:
 CODENAME: wallpapr
 Bigscreen
-Architecture:
+
+## Architecture:
 Views
 NavBar
 Home page (AllProducts)
