@@ -1,10 +1,10 @@
 # GraceShopper: Alpha
 
 ## Team
-Ned Brennan —nedbrnnn@gmail.com
-Morgan Hu — morgan.hu738@gmail.com
-Azriel Goldman — azmaster3000@gmail.com
-Ricky Rhodes — rickyarhodes@gmail.com
+- Ned Brennan — nedbrnnn@gmail.com
+- Morgan Hu — morgan.hu738@gmail.com
+- Azriel Goldman — azmaster3000@gmail.com
+- Ricky Rhodes — rickyarhodes@gmail.com
 
 ## Norms
 https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de
@@ -13,8 +13,8 @@ https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/
 ## Repo
 https://github.com/2011-FSA-Alpha/GraceShopper
 ## Project Name Ideas:
-CODENAME: wallpapr
-Bigscreen
+- CODENAME: wallpapr
+- Bigscreen
 
 ## Architecture:
 ### Views
