@@ -17,58 +17,58 @@ CODENAME: wallpapr
 Bigscreen
 
 ## Architecture:
-###Views
+### Views
 - NavBar
-Home page (AllProducts)
-Body to show all the products
-Add item form (Admin privilege)
-User Home
-Single Product
-Shopping Cart
-Checkout
-Confirmation Page
-Login Page
-404 Page
-Admin Dashboard
+- Home page (AllProducts)
+  - Body to show all the products
+- Add item form (Admin privilege)
+- User Home
+- Single Product
+- Shopping Cart
+- Checkout
+- Confirmation Page
+- Login Page
+- 404 Page
+- Admin Dashboard
 
-Forms
+### Forms
 
-Add Product
-Login
-Update Item
-Update Profile
-Add User 
-Search (stretch goal) 
+- Add Product
+- Login
+- Update Item
+- Update Profile
+- Add User 
+- Search (stretch goal) 
 
-Filters
+### Filters
 
-Price
-Date Added
-Most Relevant
-Image Size
-File Type
-Free vs. Paid
-Dominant Color (stretch goal)
+- Price
+- Date Added
+- Most Relevant
+- Image Size
+- File Type
+- Free vs. Paid
+- Dominant Color (stretch goal)
 
-Database Schema 
-Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
+### Database Schema 
+- Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
 
-Naming Conventions:
+### Naming Conventions:
 	
-Components: PascalCase // eg. AllProducts
-Reducers: camelCase // eg. myStore
-Tests: type.spec.js // eg. AllProducts.test.js, myStore.test.js
+- Components: PascalCase // eg. AllProducts
+- Reducers: camelCase // eg. myStore
+- Tests: type.spec.js // eg. AllProducts.test.js, myStore.test.js
 
-Commit Messages: 
-Semantic style — http://karma-runner.github.io/4.0/dev/git-commit-msg.html
-Eg. feat(AllProducts): display all products on the page
+### Commit Messages: 
+- Semantic style — http://karma-runner.github.io/4.0/dev/git-commit-msg.html
+- Eg. feat(AllProducts): display all products on the page
 
-Testing Style: 
+### Testing Style: 
 
-Framework: Mocha
-Assertions: Chai
-Front-end: Enzyme
-Back-end: Supertest
+- Framework: Mocha
+- Assertions: Chai
+- Front-end: Enzyme
+- Back-end: Supertest
 
 Please write tests with the `expect` style in Chai
 https://www.chaijs.com/guide/styles/#expect
