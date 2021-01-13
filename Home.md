@@ -62,7 +62,7 @@ https://github.com/2011-FSA-Alpha/GraceShopper
 ### Commit Messages: 
 - Semantic style — http://karma-runner.github.io/4.0/dev/git-commit-msg.html
 - eg. `feat(add User model to database)`
--  <what is being added>(summary of what it does) - more details if needed.
+-  what is being added(summary of what it does) - more details if needed.
 
 ### Testing Style: 
 
