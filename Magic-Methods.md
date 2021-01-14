@@ -1,6 +1,6 @@
 ### User Magic Methods
-![User](https://dl.dropboxusercontent.com/s/z3tm09yjtkvqhib/User_magic_methods.png?dl=0 =300)
+![User](https://dl.dropboxusercontent.com/s/z3tm09yjtkvqhib/User_magic_methods.png?dl=0 =300x)
 ### Product Magic Methods
-![Product](https://dl.dropboxusercontent.com/s/yrsh7fcwyk4zeup/Product_magic_Method.png?dl=0 =300)
+![Product](https://dl.dropboxusercontent.com/s/yrsh7fcwyk4zeup/Product_magic_Method.png?dl=0 =300x)
 ### Order Magic Methods
-![Order](https://dl.dropboxusercontent.com/s/h6emg5asm0m64f6/Order_magic_methods.png?dl=0 =500)
+![Order](https://dl.dropboxusercontent.com/s/h6emg5asm0m64f6/Order_magic_methods.png?dl=0 =500x)
