@@ -1,5 +1,5 @@
 ### User Magic Methods
-![User](https://dl.dropboxusercontent.com/s/z3tm09yjtkvqhib/User_magic_methods.png?dl=0 =300x)
+![User](https://dl.dropboxusercontent.com/s/z3tm09yjtkvqhib/User_magic_methods.png?dl=0 =300x300)
 ### Product Magic Methods
 ![Product](https://dl.dropboxusercontent.com/s/yrsh7fcwyk4zeup/Product_magic_Method.png?dl=0 =300x)
 ### Order Magic Methods
