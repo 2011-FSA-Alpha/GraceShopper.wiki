@@ -1,5 +1,11 @@
 # GraceShopper: Alpha
 
+| Table of Contents |   |   |   |   |
+|-------------------|---|---|---|---|
+| Norms             |   |   |   |   |
+| DB Schema         |   |   |   |   |
+| Repo              |   |   |   |   |
+
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
 - Morgan Hu — morgan.hu738@gmail.com
