@@ -1,10 +1,10 @@
 # GraceShopper: Alpha
 
-| Table of Contents |   |   |   |   |
-|-------------------|---|---|---|---|
-| Norms             |   |   |   |   |
-| DB Schema         |   |   |   |   |
-| Repo              |   |   |   |   |
+| Table of Contents |
+|-------------------|
+| [Norms](https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de)             |
+| DB Schema         |
+| Repo              |
 
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
