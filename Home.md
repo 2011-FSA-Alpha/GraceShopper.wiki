@@ -89,3 +89,13 @@ http://wallpapr.herokuapp.com/
 
 Please write tests with the `expect` style in Chai
 https://www.chaijs.com/guide/styles/#expect
+
+### PRE-Pull Request Workflow
+
+- From current feature branch
+1. `git stash`
+2. `git pull origin master`
+3. `git stash apply`
+4. `git add <new feature>`
+5. `git commit -m <commit message>`
+6. `git push`
