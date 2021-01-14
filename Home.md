@@ -91,6 +91,9 @@ http://wallpapr.herokuapp.com/
 Please write tests with the `expect` style in Chai
 https://www.chaijs.com/guide/styles/#expect
 
+To run one test:
+`npx mocha ./client/components/OrderConfirmed.spec.js  --require @babel/polyfill --require @babel/register`
+
 ### PRE-Pull Request Workflow
 
 - From current feature branch
