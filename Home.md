@@ -12,6 +12,10 @@ https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/
  https://github.com/2011-FSA-Alpha/GraceShopper/projects/1
 ## Repo
 https://github.com/2011-FSA-Alpha/GraceShopper
+
+### Database Schema 
+- Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
+
 ## Project Name Ideas:
 - CODENAME: wallpapr
 - Bigscreen
@@ -49,9 +53,6 @@ https://github.com/2011-FSA-Alpha/GraceShopper
 - File Type
 - Free vs. Paid
 - Dominant Color (stretch goal)
-
-### Database Schema 
-- Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
 
 ### Naming Conventions:
 	
