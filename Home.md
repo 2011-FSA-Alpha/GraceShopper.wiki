@@ -6,6 +6,11 @@
 | [DB Schema](https://dbdiagram.io/d/5ffdd60b80d742080a3606c2)         |
 | [Repo](https://github.com/2011-FSA-Alpha/GraceShopper)              |
 | [Team](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#team) |
+| [Project Names Ideas](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#project-name-ideas)|
+| [Architecture](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#architecture)|
+| [Naming Conventions](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#naming-conventions) |
+| [Commit Convention](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#commit-messages) |
+| [Testing Style](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#testing-style) |
 
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
