@@ -13,7 +13,7 @@ https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/
 ## Repo
 https://github.com/2011-FSA-Alpha/GraceShopper
 
-### Database Schema 
+## Database Schema 
 - Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
 
 ## Project Name Ideas:
