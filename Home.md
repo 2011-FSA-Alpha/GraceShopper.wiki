@@ -7,11 +7,12 @@
 | [Repo](https://github.com/2011-FSA-Alpha/GraceShopper)              |
 | [Team](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#team) |
 | [Project Names Ideas](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#project-name-ideas)|
-| [Architecture](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#architecture)|
+| [Architecture](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Project-Architecture)|
 | [Naming Conventions](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#naming-conventions) |
 | [Commit Convention](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#commit-messages) |
 | [Testing Style](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#testing-style) |
 | [Pre-Pull Request Workflow](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#pre-pull-request-workflow)|
+| [Magic Methods](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Magic-Methods) |
 
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
