@@ -70,6 +70,7 @@ http://wallpapr.herokuapp.com/
 - Free vs. Paid
 - Dominant Color (stretch goal)
 
+## Standardization
 ### Naming Conventions:
 	
 - Components: PascalCase // eg. AllProducts
