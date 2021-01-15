@@ -15,6 +15,7 @@
 | [Pre-Pull Request Workflow](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#pre-pull-request-workflow)|
 | [Magic Methods](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Magic-Methods) |
 | [Resolving Merge Conflicts](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Resolving-Merge-Conflicts)|
+| [Wireframes](https://www.figma.com/file/OaM113RKVYajEhSjtietB7/Wallpapr?node-id=0%3A1) |
 
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
