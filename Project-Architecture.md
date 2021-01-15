@@ -19,4 +19,14 @@
 - Update Item
 - Update Profile
 - Add User 
-- Search (stretch goal) 
+- Search (stretch goal)
+
+### Filters
+
+- Price
+- Date Added
+- Most Relevant
+- Image Size
+- File Type
+- Free vs. Paid
+- Dominant Color (stretch goal)
