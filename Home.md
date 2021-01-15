@@ -26,10 +26,10 @@
 [View Google Sheet Here](https://docs.google.com/spreadsheets/d/1RLD6lxyYgRVQynUPHA6cttJnjsQY4JfHe8xyXGOk48s/edit#gid=0)
 ## Norms
 [View Here](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Norms)
-## Github Project Management
-https://github.com/2011-FSA-Alpha/GraceShopper/projects/1
+## To-do Board
+[View To-do Board](https://github.com/2011-FSA-Alpha/GraceShopper/projects/1)
 ## Repo
-https://github.com/2011-FSA-Alpha/GraceShopper
+[Wallpapr Github Repo](https://github.com/2011-FSA-Alpha/GraceShopper)
 ## Deployment
 http://wallpapr.herokuapp.com/
 ## Database Schema 
@@ -46,9 +46,9 @@ http://wallpapr.herokuapp.com/
 ## Standardization
 ### Naming Conventions:
 	
-- Components: PascalCase // eg. AllProducts
-- Reducers: camelCase // eg. myStore
-- Tests: type.spec.js // eg. AllProducts.test.js, myStore.test.js
+- Components: PascalCase // eg. `AllProducts.js`
+- Reducers: camelCase // eg. `myStore.js`
+- Tests: type.spec.js // eg. `AllProducts.test.js`, `myStore.test.js`
 
 ### Commit Messages: 
 - Semantic style — http://karma-runner.github.io/4.0/dev/git-commit-msg.html
