@@ -22,7 +22,7 @@
   - *No one else should be able to edit my cart except me.*
 
 ### As an administrator, I want to be able to:
-- [ ] have validated data to ensure reliability.
+- [x] have validated data to ensure reliability.
   - *i.e. each customer that creates an account should only be able to do so once with a single email address.*
 - [ ] have full rights to make backend requests to add, edit, and remove products.
   - *No one else should have access.*
@@ -30,7 +30,7 @@
   - *No one else should have access.*
 
 ### As an engineer, I want to:
-- [ ] have a well-seeded database so that I am able to simulate a number of different scenarios for the user stories below.
+- [x] have a well-seeded database so that I am able to simulate a number of different scenarios for the user stories below.
   - *By doing this, you really set yourselves up to tackle many of the points throughout the tiers. In the long run, this will save you, potentially, tons of time.*
   - *For example, seed hundreds of products with dummy data so that when you get to the “pagination” user story, you won’t have to worry about adding more products.*
   - *Likewise, add a bunch of users with products in their carts so editing the cart can be worked on without already having the “add to cart” functionality built out.*
