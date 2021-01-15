@@ -1,7 +1,7 @@
 # Establishing Norms
 
 #### What does this group do when two or more members disagree (ex. on a technical approach, a technology choice, etc)?
-Voting structure with Vito as the tie-breaker
+- Voting structure with Vito as the tie-breaker
 
 #### What does this group do when a member is frustrated?
 Be open about it. Whether it is a frustration with a group member or a specific technology, don’t keep it to yourself.
