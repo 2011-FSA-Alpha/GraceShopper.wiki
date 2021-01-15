@@ -34,6 +34,8 @@
 http://wallpapr.herokuapp.com/
 ## Database Schema 
 - Diagram:  https://dbdiagram.io/d/5ffdd60b80d742080a3606c2
+## Wireframes
+[View on Figma](https://www.figma.com/file/OaM113RKVYajEhSjtietB7/Wallpapr?node-id=0%3A1)
 
 ## Project Name Ideas:
 - CODENAME: wallpapr
