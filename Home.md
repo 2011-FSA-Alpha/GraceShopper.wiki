@@ -25,7 +25,7 @@
 ## Standups @ 11:15a
 https://docs.google.com/spreadsheets/d/1RLD6lxyYgRVQynUPHA6cttJnjsQY4JfHe8xyXGOk48s/edit#gid=0
 ## Norms
-https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de
+[View Here](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Norms)
 ## Github Project Management
 https://github.com/2011-FSA-Alpha/GraceShopper/projects/1
 ## Repo
