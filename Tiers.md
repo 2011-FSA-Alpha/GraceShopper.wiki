@@ -34,7 +34,7 @@
   - *By doing this, you really set yourselves up to tackle many of the points throughout the tiers. In the long run, this will save you, potentially, tons of time.*
   - *For example, seed hundreds of products with dummy data so that when you get to the “pagination” user story, you won’t have to worry about adding more products.*
   - *Likewise, add a bunch of users with products in their carts so editing the cart can be worked on without already having the “add to cart” functionality built out.*
-- user data to be secure so that no one can unrightfully manipulate information.
+- [ ] user data to be secure so that no one can unrightfully manipulate information.
 
 ## TIER 2: E-Commerce Essentials
 
