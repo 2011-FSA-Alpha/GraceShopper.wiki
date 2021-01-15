@@ -23,7 +23,7 @@
 - Ricky Rhodes — rickyarhodes@gmail.com
 
 ## Standups @ 11:15a
-https://docs.google.com/spreadsheets/d/1RLD6lxyYgRVQynUPHA6cttJnjsQY4JfHe8xyXGOk48s/edit#gid=0
+[View Google Sheet Here](https://docs.google.com/spreadsheets/d/1RLD6lxyYgRVQynUPHA6cttJnjsQY4JfHe8xyXGOk48s/edit#gid=0)
 ## Norms
 [View Here](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Norms)
 ## Github Project Management
