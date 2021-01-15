@@ -3,6 +3,7 @@
 | Table of Contents |
 |-------------------|
 | [Norms](https://docs.google.com/document/d/1RZX_4oq9NPTqnFa1xD6Gb37yfqa_OBrQTm3jj2OSO4k/edit?ts=5ffc82de)             |
+| [Tiers Checklist](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Tiers) |
 | [DB Schema](https://dbdiagram.io/d/5ffdd60b80d742080a3606c2)         |
 | [Repo](https://github.com/2011-FSA-Alpha/GraceShopper)              |
 | [Team](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#team) |
