@@ -38,15 +38,7 @@ http://wallpapr.herokuapp.com/
 - wallpapr.jpg
 - pixlr
 
-### Filters
-
-- Price
-- Date Added
-- Most Relevant
-- Image Size
-- File Type
-- Free vs. Paid
-- Dominant Color (stretch goal)
+- - -
 
 ## Standardization
 ### Naming Conventions:
