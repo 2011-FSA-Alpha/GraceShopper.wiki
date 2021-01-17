@@ -41,7 +41,7 @@
 <details><summary>Click Here To Open</summary>
 
 ### As a customer, I want to be able to:
-- [ ] see all products that belong to a certain category.
+- [x] see all products that belong to a certain category.
   - *Keep this simple. For example, a product can only belong to one category.*
 - [ ] explore an aesthetically pleasing website so I can easily navigate around and enjoy the experience (UI/UX).
   - *This includes front-end data validations. For example, if certain fields of a form are required and must be in a specific format, this is obvious to the user.*
