@@ -15,8 +15,8 @@
 | Standards |
 | [Naming Conventions](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#naming-conventions) |
 | [Commit Convention](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#commit-messages) |
-| Workflows |
 | [Testing Style](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#testing-style) |
+| Workflows |
 | [Pre-Pull Request Workflow](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#pre-pull-request-workflow)|
 | [Magic Methods](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Magic-Methods) |
 | [Resolving Merge Conflicts](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Resolving-Merge-Conflicts)|
