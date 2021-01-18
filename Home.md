@@ -5,18 +5,21 @@
 | Project Management |
 | [Norms](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Norms)             |
 | [Tiers Checklist](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Tiers) |
+| [Repo](https://github.com/2011-FSA-Alpha/GraceShopper)              |
+| [Team](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#team) |
 | Project Architecture |
-| [DB Schema](https://dbdiagram.io/d/5ffdd60b80d742080a3606c2)         |
-
-| [Project Names Ideas](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#project-name-ideas)|
 | [Architecture](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Project-Architecture)|
+| [DB Schema](https://dbdiagram.io/d/5ffdd60b80d742080a3606c2)         |
+| [Wireframes](https://www.figma.com/file/OaM113RKVYajEhSjtietB7/Wallpapr?node-id=0%3A1) |
+| [Project Names Ideas](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#project-name-ideas)|
+| Standards |
 | [Naming Conventions](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#naming-conventions) |
 | [Commit Convention](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#commit-messages) |
+| Workflows |
 | [Testing Style](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#testing-style) |
 | [Pre-Pull Request Workflow](https://github.com/2011-FSA-Alpha/GraceShopper/wiki#pre-pull-request-workflow)|
 | [Magic Methods](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Magic-Methods) |
 | [Resolving Merge Conflicts](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Resolving-Merge-Conflicts)|
-| [Wireframes](https://www.figma.com/file/OaM113RKVYajEhSjtietB7/Wallpapr?node-id=0%3A1) |
 
 ## Team
 - Ned Brennan — nedbrnnn@gmail.com
