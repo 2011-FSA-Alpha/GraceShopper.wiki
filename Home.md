@@ -74,7 +74,7 @@ Please write tests with the `expect` style in Chai
 https://www.chaijs.com/guide/styles/#expect
 
 #### Run a single test file:
-`npx mocha ./client/components/OrderConfirmed.spec.js  --require @babel/polyfill --require @babel/register`
+`npx mocha ./client/components/OrderConfirmed.spec.js  --require @babel/polyfill --require @babel/register -w`
 
 ### Pre-Pull Request Workflow
 
