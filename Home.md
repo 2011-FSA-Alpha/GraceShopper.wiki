@@ -4,7 +4,7 @@
 |-------------------|
 | Project Management |
 | [Norms](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Norms)             |
-| [Standup Info]() |
+| [Standup Info](https://docs.google.com/spreadsheets/d/1RLD6lxyYgRVQynUPHA6cttJnjsQY4JfHe8xyXGOk48s/edit#gid=0) |
 | [Tiers Checklist](https://github.com/2011-FSA-Alpha/GraceShopper/wiki/Tiers) |
 | [To-do List](https://github.com/2011-FSA-Alpha/GraceShopper/projects/1) |
 | [Repo](https://github.com/2011-FSA-Alpha/GraceShopper)              |
